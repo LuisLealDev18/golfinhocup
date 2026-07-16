@@ -6,12 +6,6 @@ import { CalendarDays } from 'lucide-react'
 
 function formatDate(date: Date | null) {
   if (!date) return 'Data a definir'
-  return new Intl.DateTimeFormat('pt-BR', {
-    day: '2-digit',
-    month: 'short',
-    hour: '2-digit',
-    minute: '2-digit',
-  }).format(new Date(date))
 }
 
 export function UpcomingMatches({

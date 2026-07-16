@@ -80,7 +80,7 @@ export default async function HomePage() {
             Golfinhos Cup 2026
           </p>
           <p className="mt-1">
-            Campeonato de futebol • Todos os direitos reservados
+            Campeonato de Futsal • Todos os direitos reservados
           </p>
         </div>
       </footer>
